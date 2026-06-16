@@ -1,0 +1,6 @@
+{
+  "name": "TestingLab",
+  "description": "An interactive software testing educational platform featuring simulation modules for Black Box and White Box testing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
